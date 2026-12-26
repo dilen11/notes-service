@@ -17,7 +17,7 @@ Run the tests with `python -m pytest`, and the linter with `ruff check .`.
 Or with Docker, keeping the data in a volume:
 
 ```bash
-docker build -t notes . && docker run -p 8000:8000 -v notes-data:/data notes
+docker compose up --build
 ```
 
 ## Try it
